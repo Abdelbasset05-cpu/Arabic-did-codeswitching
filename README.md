@@ -70,4 +70,4 @@ All models use the same text cleaning (tashkeel and tatweel removed; alef forms,
 
 ## Use of generative AI
 
-Generative AI (Claude) was used to help write and debug the code, organize this repository, produce the figures, and draft and refine the text of the paper and slides. The authors designed the study, built the code-switched test set with native speakers, ran all experiments, and checked every reported number against the result files.
+Claude was used to support the refinement of clarity and readability in some paragraphs, to help debug the experimental code, to organize the repository, and to produce the figures. The authors designed the study, wrote the paper, created the code-switched test set with native speakers, conducted the experiments, verified all reported values against the result files, and revised the final manuscript.
