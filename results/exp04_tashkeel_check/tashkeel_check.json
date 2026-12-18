@@ -1,0 +1,6 @@
+{
+  "sentences_with_tashkeel_pct": 3.115277777777778,
+  "marks_pct_of_chars": 0.11789602325570947,
+  "svm_macro_f1_tashkeel_removed": 0.9227599991702191,
+  "svm_macro_f1_tashkeel_kept": 0.9235027587916821
+}

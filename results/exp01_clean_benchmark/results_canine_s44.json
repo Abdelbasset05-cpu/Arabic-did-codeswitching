@@ -1,0 +1,112 @@
+{
+  "model": "canine",
+  "seed": 44,
+  "test": {
+    "accuracy": 0.8970833333333333,
+    "macro_f1": 0.8969336845407937
+  },
+  "per_class_f1": {
+    "BEI": 0.8801,
+    "CAI": 0.8694,
+    "DOH": 0.8635,
+    "MSA": 0.9749,
+    "RAB": 0.91,
+    "TUN": 0.8837
+  },
+  "confusion_row_pct": [
+    [
+      85.0,
+      3.6,
+      5.3,
+      1.8,
+      1.6,
+      2.8
+    ],
+    [
+      3.2,
+      83.9,
+      6.3,
+      2.2,
+      1.6,
+      2.8
+    ],
+    [
+      1.9,
+      2.1,
+      91.0,
+      0.0,
+      2.1,
+      2.9
+    ],
+    [
+      0.4,
+      0.4,
+      0.0,
+      99.1,
+      0.0,
+      0.0
+    ],
+    [
+      0.8,
+      1.2,
+      3.6,
+      0.1,
+      90.4,
+      3.7
+    ],
+    [
+      1.8,
+      1.8,
+      4.4,
+      0.1,
+      3.0,
+      88.9
+    ]
+  ],
+  "codeswitch": {
+    "ALL": {
+      "n": 230,
+      "recall_original": 0.9217391304347826,
+      "recall_codeswitched": 0.8782608695652174,
+      "drop_points": 4.347826086956519,
+      "broke": 12,
+      "fixed": 2,
+      "mcnemar_p": 0.012939453125,
+      "wrong_cs_predicted_as": {
+        "TUN": 14,
+        "DOH": 8,
+        "CAI": 6
+      }
+    },
+    "EN": {
+      "n": 115,
+      "recall_original": 0.9217391304347826,
+      "recall_codeswitched": 0.8608695652173913,
+      "drop_points": 6.086956521739129,
+      "broke": 8,
+      "fixed": 1,
+      "mcnemar_p": 0.0390625,
+      "wrong_cs_predicted_as": {
+        "TUN": 8,
+        "DOH": 4,
+        "CAI": 4
+      }
+    },
+    "FR": {
+      "n": 115,
+      "recall_original": 0.9217391304347826,
+      "recall_codeswitched": 0.8956521739130435,
+      "drop_points": 2.608695652173909,
+      "broke": 4,
+      "fixed": 1,
+      "mcnemar_p": 0.375,
+      "wrong_cs_predicted_as": {
+        "TUN": 6,
+        "DOH": 4,
+        "CAI": 2
+      }
+    }
+  },
+  "model_name": "google/canine-s",
+  "train_minutes": 21.1
+}
