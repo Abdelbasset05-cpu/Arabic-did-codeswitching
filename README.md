@@ -70,4 +70,4 @@ All models use the same text cleaning (tashkeel and tatweel removed; alef forms,
 
 ## Use of generative AI
 
-Generative AI (Claude) was used to help write and debug code, organize this repository and refine the wording of the paper and slides. All experiments were run and checked by the authors.
+Claude was used to help the clarity and the readability of some paragraphs, as well as debug code and organize this repository. All experiments were run and checked by the authors.
