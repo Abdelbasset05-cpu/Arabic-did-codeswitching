@@ -44,7 +44,7 @@ src/              reusable code
 results/          one folder per experiment: per-run JSON, predictions (CSV), tables and figures
 documentation/
   paper/          final paper (Word source and PDF, IEEE conference format)
-  presentation/   final presentation (PowerPoint) and speaker script
+  presentation/   final presentation (PowerPoint) 
 ```
 
 ## How to reproduce
