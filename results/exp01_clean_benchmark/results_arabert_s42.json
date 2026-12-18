@@ -1,0 +1,116 @@
+{
+  "model": "arabert",
+  "seed": 42,
+  "test": {
+    "accuracy": 0.9073333333333333,
+    "macro_f1": 0.9074596821302604
+  },
+  "per_class_f1": {
+    "BEI": 0.8924,
+    "CAI": 0.8845,
+    "DOH": 0.8748,
+    "MSA": 0.9609,
+    "RAB": 0.9251,
+    "TUN": 0.9071
+  },
+  "confusion_row_pct": [
+    [
+      86.4,
+      4.4,
+      6.0,
+      0.7,
+      1.0,
+      1.5
+    ],
+    [
+      2.4,
+      87.9,
+      6.3,
+      1.5,
+      1.0,
+      1.0
+    ],
+    [
+      1.6,
+      2.2,
+      92.9,
+      1.4,
+      0.8,
+      1.2
+    ],
+    [
+      0.2,
+      0.5,
+      1.0,
+      97.8,
+      0.4,
+      0.2
+    ],
+    [
+      1.2,
+      1.5,
+      2.5,
+      1.2,
+      91.0,
+      2.6
+    ],
+    [
+      2.0,
+      2.3,
+      3.7,
+      1.0,
+      2.6,
+      88.4
+    ]
+  ],
+  "codeswitch": {
+    "ALL": {
+      "n": 230,
+      "recall_original": 0.9391304347826087,
+      "recall_codeswitched": 0.9478260869565217,
+      "drop_points": -0.8695652173912993,
+      "broke": 3,
+      "fixed": 5,
+      "mcnemar_p": 0.7265625,
+      "wrong_cs_predicted_as": {
+        "CAI": 2,
+        "TUN": 5,
+        "DOH": 2,
+        "MSA": 1,
+        "BEI": 2
+      }
+    },
+    "EN": {
+      "n": 115,
+      "recall_original": 0.9391304347826087,
+      "recall_codeswitched": 0.9391304347826087,
+      "drop_points": 0.0,
+      "broke": 2,
+      "fixed": 2,
+      "mcnemar_p": 1.0,
+      "wrong_cs_predicted_as": {
+        "CAI": 2,
+        "DOH": 1,
+        "MSA": 1,
+        "BEI": 1,
+        "TUN": 2
+      }
+    },
+    "FR": {
+      "n": 115,
+      "recall_original": 0.9391304347826087,
+      "recall_codeswitched": 0.9565217391304348,
+      "drop_points": -1.7391304347826098,
+      "broke": 1,
+      "fixed": 3,
+      "mcnemar_p": 0.625,
+      "wrong_cs_predicted_as": {
+        "TUN": 3,
+        "BEI": 1,
+        "DOH": 1
+      }
+    }
+  },
+  "model_name": "aubmindlab/bert-base-arabertv02",
+  "train_minutes": 13.3
+}

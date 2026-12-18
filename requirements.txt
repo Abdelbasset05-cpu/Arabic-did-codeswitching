@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+torch
+transformers>=4.40
+datasets
+accelerate
+openpyxl
+nbformat
