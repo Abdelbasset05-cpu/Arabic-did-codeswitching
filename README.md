@@ -1,7 +1,7 @@
 # Robust Arabic Dialect Identification Under Code-Switching
 
 **CSC 5351 Neural Networks · Al Akhawayn University · Fall 2026**
-Riyad El Bannay and Mehdi Nassib · Instructor: Dr. Asmae Mourhir
+Riyad El Bannay and Mehdi Nassib · Professor: Dr. Asmae Mourhir
 
 We compare a character n-gram SVM, two fine-tuned pretrained transformers (AraBERT v02, subword; CANINE-s, character-level) and **Char-TF**, a small character-level transformer we wrote and trained from scratch, on six Arabic varieties of MADAR Corpus-6 (Beirut, Cairo, Doha, MSA, Rabat, Tunis). We then test each model on **230 paired sentences**: 115 Moroccan Darija sentences, each rewritten with French and with English insertions, and measure how much Darija recall drops. Finally we test a fix: training with synthetic code-switching.
 
